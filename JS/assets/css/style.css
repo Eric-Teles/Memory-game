@@ -78,12 +78,21 @@ align-items: center;
 justify-content:  center;
 }
 
+.Content div{
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    justify-content: space-around;
 
-.Content .painel{
+}
+
+
+
+.Content div .painel{
     margin-top      : 12vh;
-    background-color: rgba(132, 110, 84, 0.876);
-    width           : 35vw;
-    height          : 35vw;
+    background-color: rgba(132, 110, 84, 10);
+    width           : 25vw;
+    height          : 25vw;
     border-radius   : 1rem;
     display         : grid;
     grid-template-rows      : 33.33% 33.33% 33.33% ;
@@ -94,10 +103,33 @@ justify-content:  center;
 }
 
 .score-menu{
-    background-color: yellow;
-    display: grid;
-    grid-template-rows: 50% 50%;
+    
+    display: flex;
+    justify-content:  space-around;
+    align-items: center;
+    margin-top: 18vh;
+    height      : 5rem;
+    max-height  : 10rem ;
+    max-width   : 25rem;
+    width       : 10rem
 }
+
+.st-play{
+    font-family: 'Black Ops One';
+    width: 8rem;
+    height: 5rem;
+    border: none;
+    background:rgb(28, 255, 58) ;
+    border-radius: 25%;
+    font-size: 2rem;
+    padding: 1rem;
+    
+}
+.st-play-ativo{
+    box-shadow: 0 0 20px 6px rgb(18, 73, 3);
+    transform: scale(0.95);
+}
+
 #play{
 
     width: 35vh;
@@ -112,11 +144,45 @@ justify-content:  center;
     font-family : Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
     font-weight : 600;
     color       : rgba(0, 0, 0, 0.1);
-    margin      : 0.15rem;
-    border-radius: 0.15rem;
+    margin      : 0.5rem;
+    border-radius: 0.8rem;
     border-color: transparent;
-    
+    background: var(--cor);
 }
+
+.celula:nth-child(1) {
+    --cor: rgb(245, 131, 0);
+}
+.celula:nth-child(2) {
+    --cor:rgb(0, 208, 255) ;
+}
+.celula:nth-child(3) {
+    --cor: rgb(153, 0, 255);
+}
+.celula:nth-child(4) {
+    --cor: rgb(255, 255, 0);
+}
+.celula:nth-child(5) {
+    --cor: rgb(227, 232, 232);
+}
+.celula:nth-child(6) {
+    --cor: rgba(155, 0, 155, 1);
+}
+.celula:nth-child(7) {
+    --cor: rgba(155, 0, 0, 1);
+}
+.celula:nth-child(8) {
+    --cor: rgba(0, 155, 0, 1);
+}
+.celula:nth-child(9) {
+    --cor: rgba(0, 0, 155, 1);
+}
+
+.celula.ativo{
+
+    box-shadow: 0 0 20px 6px var(--cor);
+    transform: scale(1.05); /* Dá uma leve expandida opcional */
+} 
 
 
 .rodape{
